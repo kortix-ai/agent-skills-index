@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Agent Skills index: public SKILL.md skills on GitHub"
+type: dataset
+authors:
+  - name: "Kortix"
+    website: "https://kortix.com"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://agentskillsguide.dev/claude-skills-directory/"
+repository-code: "https://github.com/kortix-ai/agent-skills-index"
+keywords:
+  - agent-skills
+  - claude-code
+  - skill-md

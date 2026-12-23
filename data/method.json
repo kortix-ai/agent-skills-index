@@ -1,0 +1,180 @@
+{
+ "generated_at": "2026-12-23T16:42:57Z",
+ "source": "Public GitHub repositories; see gen_skills.py on how rows are found, deduplicated and ordered",
+ "layout": {
+  "repos": [
+   "full_name",
+   "stars",
+   "license",
+   "updated",
+   "branch",
+   "marketplace"
+  ],
+  "rows": [
+   "repo_index",
+   "name",
+   "description",
+   "dir",
+   "plugin",
+   "skill_license"
+  ]
+ },
+ "order": "rows are in the default order: repos by stars, 3 skills per repo at a time",
+ "per_repo": 30,
+ "max_rows": 3500,
+ "min_stars": 10,
+ "count": 3500,
+ "repo_count": 264,
+ "excluded": {
+  "morluto/rea": "508,642 stars and 121,140 forks eight months after it was created (2026-04-14), with 1,882 watchers. That would make it the third most-starred repository on GitHub and the most-forked of the 22 with more than 250,000 stars. GitHub no longer lists any repository's stargazers, so the count cannot be checked (2026-12-23)."
+ },
+ "method": {
+  "sources": {
+   "failed_searches": [],
+   "repo_search": {
+    "claude skills": 300,
+    "agent skills": 300,
+    "claude code skills": 300,
+    "SKILL.md": 300,
+    "topic:claude-skills": 300,
+    "topic:agent-skills": 300,
+    "topic:claude-code-skills": 300,
+    "topic:claude-skill": 300,
+    "topic:agent-skill": 300,
+    "topic:skills": 300,
+    "claude code plugin": 300,
+    "topic:claude-code-plugin": 300,
+    "topic:claude-plugin": 300,
+    "codex skills": 300
+   },
+   "lists_skipped": [
+    "xianyu110/awesome-openclaw-tutorial",
+    "taishi-i/awesome-ChatGPT-repositories",
+    "Shubhamsaboo/awesome-llm-apps",
+    "github/awesome-copilot",
+    "ikaijua/Awesome-AITools",
+    "fengyiqicoder/awesome-fable-5.2",
+    "reacher-z/Awesome-REA",
+    "morluto/awesome-reverse-engineering",
+    "LearnPrompt/awesome-seedance",
+    "freestylefly/awesome-gpt-image-2"
+   ],
+   "lists": {
+    "ComposioHQ/awesome-claude-skills": 63,
+    "travisvn/awesome-claude-skills": 35,
+    "BehiSecc/awesome-claude-skills": 257,
+    "VoltAgent/awesome-agent-skills": 855,
+    "hesreallyhim/awesome-claude-code": 228,
+    "sickn33/agentic-awesome-skills": 683,
+    "gamedev-skills/awesome-gamedev-agent-skills": 0,
+    "heilcheng/awesome-agent-skills": 456,
+    "zhuyansen/awesome-claude-video-skills": 828,
+    "bergside/awesome-design-skills": 2,
+    "UnderleveledBuilder/awesome-short-drama-skills": 712,
+    "rohitg00/awesome-claude-code-toolkit": 799,
+    "0xNyk/awesome-hermes-agent": 435,
+    "libukai/awesome-agent-skills": 74,
+    "RKiding/Awesome-finance-skills": 4,
+    "WenyuChiou/awesome-agentic-ai-zh": 2,
+    "composio-community/awesome-claude-plugins": 20,
+    "VoltAgent/awesome-openclaw-skills": 5,
+    "composio-community/awesome-codex-skills": 14,
+    "tmstack/awesome-persona-skills": 74
+   },
+   "code_search": {
+    "filename:SKILL.md": 1000,
+    "filename:SKILL.md path:skills": 1000,
+    "filename:SKILL.md path:.claude/skills": 1000,
+    "filename:SKILL.md path:plugins": 1000,
+    "filename:SKILL.md path:.agents/skills": 1000,
+    "filename:SKILL.md path:.github/skills": 500,
+    "filename:SKILL.md path:.codex/skills": 500,
+    "postgres filename:SKILL.md": 300,
+    "terraform filename:SKILL.md": 300,
+    "kubernetes filename:SKILL.md": 300,
+    "react filename:SKILL.md": 300,
+    "pdf filename:SKILL.md": 300,
+    "testing filename:SKILL.md": 300,
+    "security filename:SKILL.md": 300,
+    "aws filename:SKILL.md": 300,
+    "docker filename:SKILL.md": 300,
+    "database filename:SKILL.md": 300,
+    "excel filename:SKILL.md": 300,
+    "figma filename:SKILL.md": 300,
+    "marketing filename:SKILL.md": 300,
+    "finance filename:SKILL.md": 300,
+    "rust filename:SKILL.md": 300,
+    "swift filename:SKILL.md": 300,
+    "android filename:SKILL.md": 300,
+    "seo filename:SKILL.md": 300,
+    "stripe filename:SKILL.md": 300,
+    "supabase filename:SKILL.md": 300
+   }
+  },
+  "stats": {
+   "repos_with_skill_md": 339,
+   "skill_md_fetched": 6601,
+   "skill_md_skipped_dirs": 647,
+   "drop_fetch": 0,
+   "drop_parse": 94,
+   "drop_missing": 32,
+   "drop_placeholder_or_invalid": 61,
+   "drop_duplicate_in_repo": 551,
+   "drop_copy": 107,
+   "drop_per_repo_cap": 1210,
+   "drop_max_rows": 0,
+   "tree_failed": 0,
+   "truncated_trees": [
+    "sickn33/agentic-awesome-skills",
+    "Azure/azure-sdk-for-net"
+   ],
+   "probed_for_folders": 1738,
+   "candidates": 11628,
+   "resolved": 11492,
+   "kept_after_fork_archive": 11437,
+   "eligible_to_walk": 5581,
+   "eligible_by_reason": {
+    "code": 1997,
+    "folder": 1113,
+    "named": 2471
+   },
+   "repos_walked": 360,
+   "walked_down_to_stars": 5715,
+   "smallest_repo_stars": 7720,
+   "row_repos_first_found_by": {
+    "repo-search": 189,
+    "list": 57,
+    "known": 1,
+    "code": 17
+   },
+   "parse_failures": 94,
+   "duplicates_logged": 658
+  },
+  "star_flags": [
+   {
+    "repo": "morluto/rea",
+    "stars": 508654,
+    "forks": 121143,
+    "watchers": 1881,
+    "created": "2026-04-14",
+    "signals": [
+     "2,010 stars a day for 253 days",
+     "forks are 0.24 of stars"
+    ],
+    "excluded": true
+   },
+   {
+    "repo": "punkpeye/awesome-mcp-servers",
+    "stars": 99521,
+    "forks": 23620,
+    "watchers": 60,
+    "created": "2024-11-30",
+    "signals": [
+     "forks are 0.24 of stars",
+     "watchers are 0.0006 of stars"
+    ],
+    "excluded": false
+   }
+  ]
+ }
+}
